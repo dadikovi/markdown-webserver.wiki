@@ -1,4 +1,6 @@
 Next improvements will be:
 
-* markdown tables should rendered with borders
-* release version 1.2.0
+* tests, travis, create npm module
+* real modularity
+* (...)
+* release version 1.3.0
